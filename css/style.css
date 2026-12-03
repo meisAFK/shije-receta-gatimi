@@ -94,3 +94,37 @@ footer {
     border-radius: 8px;
     margin-bottom: 15px;
 }
+.cooking-tip {
+    background-color: #e8efe5;
+    border-left: 4px solid #264b36;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.cooking-tip h3 {
+    color: #264b36;
+    margin-bottom: 10px;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .recipe-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .recipe-container {
+        grid-template-columns: 1fr;
+    }
+}
