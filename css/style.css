@@ -69,17 +69,16 @@ footer {
     padding: 20px;
 }
 .recipe-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-    flex-wrap: wrap;
 }
 
 .recipe-container article {
     background-color: white;
     padding: 20px;
     border-radius: 10px;
-    flex: 1;
-    min-width: 220px;
+   
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -106,7 +105,7 @@ footer {
     color: #264b36;
     margin-bottom: 10px;
 }
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
     header {
         flex-direction: column;
         gap: 15px;
