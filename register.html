@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shije - Register</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shije</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="recipes.html">Recetat</a></li>
+                <li><a href="categories.html">Kategoritë</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-container">
+        <h2>Krijo llogarinë tënde</h2>
+
+        <form id="register-form">
+
+            <label for="name">Emri i plotë</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="password">Fjalëkalimi</label>
+            <input type="password" id="password" required>
+
+            <label for="confirm-password">Konfirmo fjalëkalimin</label>
+            <input type="password" id="confirm-password" required>
+
+            <button type="submit">Regjistrohu</button>
+
+        </form>
+
+        <p>Ke llogari?
+            <a href="login.html">Kyçu</a>
+        </p>
+    </main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>
