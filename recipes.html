@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetat | Shije</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Shije</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ballina</a></li>
+                <li><a href="recipes.html">Recetat</a></li>
+                <li><a href="categories.html">Kategoritë</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Recetat tona</h2>
+        <p>Zbuloni receta të shijshme për çdo ditë.</p>
+
+        <input type="search" id="recipeSearch"
+               placeholder="Kërko një recetë...">
+
+        <section class="recipe-container">
+
+            <article class="recipe-card" data-category="pizza">
+                <img src="images/pizza.jpg" alt="Pizza">
+                <h3>Pizza Margherita</h3>
+                <p>Pizza me domate, mozzarella dhe borzilok.</p>
+                <p>Koha: 30 minuta</p>
+                <details class="recipe-details">
+    <summary>Shiko recetën</summary>
+
+    <h4>Përbërësit</h4>
+    <ul>
+        <li>250 g brumë për pizza</li>
+        <li>100 g salcë domatesh</li>
+        <li>150 g mozzarella</li>
+        <li>Borzilok i freskët</li>
+        <li>Vaj ulliri</li>
+    </ul>
+
+    <h4>Përgatitja</h4>
+    <ol>
+        <li>Shtrije brumin në formë rrethore.</li>
+        <li>Shto salcën e domateve dhe mozzarellën.</li>
+        <li>Piqe në 220°C për 12-15 minuta.</li>
+        <li>Shto borzilokun dhe shërbeje.</li>
+    </ol>
+</details>
+            </article>
+
+            <article class="recipe-card" data-category="pasta">
+                <img src="images/pasta.jpg" alt="Pasta">
+                <h3>Pasta Italiane</h3>
+                <p>Pasta me salcë domatesh dhe parmezan.</p>
+                <p>Koha: 25 minuta</p>
+                <details class="recipe-details">
+    <summary>Shiko recetën</summary>
+
+    <h4>Përbërësit</h4>
+    <ul>
+        <li>250 g pasta</li>
+        <li>200 g salcë domatesh</li>
+        <li>50 g djathë parmezan</li>
+        <li>2 thelpinj hudhër</li>
+        <li>Vaj ulliri</li>
+        <li>Kripë dhe piper</li>
+    </ul>
+
+    <h4>Përgatitja</h4>
+    <ol>
+        <li>Ziej pastat sipas udhëzimeve në paketim.</li>
+        <li>Skuq hudhrën me vaj ulliri.</li>
+        <li>Shto salcën e domateve dhe erëzat.</li>
+        <li>Përziej pastat me salcën.</li>
+        <li>Shto parmezanin dhe shërbeji.</li>
+    </ol>
+</details>
+            </article>
+
+            <article class="recipe-card" data-category="salad">
+                <img src="images/salad.jpg" alt="Sallatë">
+                <h3>Sallatë e freskët</h3>
+                <p>Sallatë me perime të freskëta dhe vaj ulliri.</p>
+                <p>Koha: 15 minuta</p>
+                <details class="recipe-details">
+    <summary>Shiko recetën</summary>
+
+    <h4>Përbërësit</h4>
+    <ul>
+        <li>2 domate</li>
+        <li>1 kastravec</li>
+        <li>100 g sallatë jeshile</li>
+        <li>50 g djathë feta</li>
+        <li>2 lugë vaj ulliri</li>
+        <li>Lëng limoni</li>
+        <li>Kripë dhe piper</li>
+    </ul>
+
+    <h4>Përgatitja</h4>
+    <ol>
+        <li>Laji mirë të gjitha perimet.</li>
+        <li>Preji perimet në copa të vogla.</li>
+        <li>Vendosi në një enë dhe shto djathin.</li>
+        <li>Shto vajin e ullirit dhe lëngun e limonit.</li>
+        <li>Përzieji dhe shërbeje sallatën.</li>
+    </ol>
+</details>
+            </article>
+
+        </section>
+        <p id="noResults" hidden>
+    Nuk u gjet asnjë recetë. Provoni një kërkim tjetër.
+</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Shije - Receta Gatimi</p>
+    </footer>
+
+    <script src="js/recipes.js"></script>
+</body>
+</html>

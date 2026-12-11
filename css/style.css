@@ -237,3 +237,88 @@ footer {
         padding: 20px;
     }
 }
+/* Recipe Search */
+
+#recipeSearch {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    margin: 20px 0 25px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: white;
+    outline: none;
+}
+
+#recipeSearch:focus {
+    border-color: #264b36;
+    box-shadow: 0 0 0 3px rgba(38, 75, 54, 0.1);
+}
+/* Recipe Details */
+
+.recipe-details {
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.recipe-details summary {
+    background-color: #264b36;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+.recipe-details summary:hover {
+    background-color: #366348;
+}
+
+.recipe-details h4 {
+    color: #264b36;
+    font-size: 16px;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.recipe-details ul,
+.recipe-details ol {
+    padding-left: 22px;
+    margin-bottom: 15px;
+}
+
+.recipe-details li {
+    margin-bottom: 5px;
+}
+/* Final Recipe Improvements */
+
+.recipe-container {
+    align-items: start;
+}
+
+#noResults {
+    text-align: center;
+    color: #666;
+    font-size: 16px;
+    margin: 30px 0;
+}
+/* Sticky Footer */
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
