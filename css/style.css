@@ -322,3 +322,22 @@ main {
 footer {
     margin-top: auto;
 }
+.recipe-container.categories-grid {
+    align-items: stretch;
+    grid-auto-rows: 1fr;
+}
+
+.categories-grid .recipe-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.categories-grid .category-btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.categories-grid .recipe-card p {
+    margin-bottom: 15px;
+}
