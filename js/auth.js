@@ -32,3 +32,20 @@ if (loginForm) {
         }
     });
 }
+
+// Show/Hide Password
+const toggleButtons = document.querySelectorAll(".toggle-password");
+
+toggleButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+        const passwordInput = document.getElementById(button.dataset.target);
+
+        if (passwordInput.type === "password") {
+            passwordInput.type = "text";
+            button.textContent = "Fshih";
+        } else {
+            passwordInput.type = "password";
+            button.textContent = "Shfaq";
+        }
+    });
+});
